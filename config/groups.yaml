@@ -1,0 +1,7 @@
+# Facebook rental groups to scrape
+# Replace the placeholder URLs with real group URLs
+groups:
+  - name: "Tel Aviv Apartments 1"
+    url: "https://www.facebook.com/groups/101875683484689"
+  - name: "Tel Aviv Apartments 2"
+    url: "https://www.facebook.com/groups/305724686290054"

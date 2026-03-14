@@ -1,0 +1,36 @@
+# Operational tuning parameters for fb-groups-digest
+# Edit these to adjust behaviour without touching source code.
+
+scraping:
+  # Number of scroll steps per group page
+  scroll_iterations: 3
+  # Seconds to wait between scrolls
+  scroll_delay_secs: 3.0
+  # Pixels to scroll each step
+  scroll_pixels: 800
+  # Milliseconds to wait after initial page load before scrolling
+  page_load_wait_ms: 5000
+  # Seconds to wait after navigating to a post URL before extracting text
+  post_extract_wait_secs: 3
+
+scoring:
+  model: claude-sonnet-4-6
+  # Number of listings sent to the model in a single API call
+  batch_size: 15
+  # Maximum API retry attempts per batch on transient errors
+  max_retries: 3
+  # Max tokens in the model response
+  max_tokens: 4096
+  # Approximate token costs for claude-sonnet-4-6 (USD per million tokens)
+  input_cost_per_million_tokens: 3.0
+  output_cost_per_million_tokens: 15.0
+
+digest:
+  # Characters of post text shown in the digest preview
+  post_text_preview_chars: 250
+  # Characters of scoring reasoning shown in the digest preview
+  reasoning_preview_chars: 120
+
+telegram:
+  # HTTP request timeout in seconds for Telegram API calls
+  request_timeout_secs: 30.0

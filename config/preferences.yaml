@@ -1,0 +1,65 @@
+# Scoring threshold — listings with score below this are filtered out
+min_score: 6
+
+# Price range in NIS/month
+price:
+  min: 
+  max: 7000
+
+# Apartment size in rooms (Israeli standard: 1, 1.5, 2, 2.5, 3, 3.5, 4...)
+size:
+  min_rooms: 2
+  max_rooms: 
+
+# Preferred neighborhoods / areas (score higher if matched)
+locations:
+  preferred:
+    - פלורנטין
+    - לב תל אביב
+    - נווה צדק
+    - יפו
+    - לוינסקי
+    - בבלי
+    - רמת אביב
+  acceptable:
+    - תל אביב
+    - גבעתיים
+    - רמת גן
+
+# Desired apartment features
+features:
+  # Strong preferences (high score boost)
+  required:
+    - ללא תיווך  # no broker / direct from owner
+
+  # Nice to have (moderate score boost)
+  preferred:
+    - מעלית        # elevator
+    - חניה          # parking
+    - מרפסת        # balcony
+    - ממ"ד          # safe room
+    - מיזוג          # AC
+
+  # Pet-friendly
+  pets_allowed: true
+
+# Keywords that boost the score
+include_keywords:
+  - ללא תיווך
+  - ישירות מהבעלים
+  - בעל דירה
+  - חיות מחמד
+  - כלב
+  - חתול
+
+# Keywords that lower the score or disqualify
+exclude_keywords:
+  - תיווך
+  - עמלת תיווך
+  - שותפ  # looking for roommate (partial match)
+  - מחפש/ת דירה  # seeking (not offering)
+
+# Availability window
+availability:
+  # Only consider listings available within this many months
+  max_months_ahead: 3
